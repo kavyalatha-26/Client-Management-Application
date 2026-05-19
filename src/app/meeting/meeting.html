@@ -1,0 +1,20 @@
+<div class="container">
+  <h2>Create Meeting Schedule</h2>
+
+  <form (ngSubmit)="scheduleMeeting()">
+
+    <label>Meeting Topic</label>
+    <input type="text" [(ngModel)]="meeting.topic" name="topic">
+
+    <label>Number of Participants</label>
+    <input type="number" [(ngModel)]="meeting.participants" name="participants">
+
+    <label>Start Time</label>
+    <input type="datetime-local"
+           [(ngModel)]="meeting.startTime"
+           name="startTime"/>
+
+    <button type="submit">Schedule</button>
+
+  </form>
+</div>
